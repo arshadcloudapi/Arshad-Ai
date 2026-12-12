@@ -1,0 +1,6 @@
+{
+  "name": "Arshad AI",
+  "description": "A sleek neon-accented dark-mode AI Voice Companion and Conversational Assistant with real-time voice conversation, companion customization, and rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
